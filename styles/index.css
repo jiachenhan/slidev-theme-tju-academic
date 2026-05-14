@@ -1,0 +1,14 @@
+/* TJU Academic Theme — global CSS variables */
+:root {
+  --tju-blue-dark: #145397;
+  --tju-blue-mid: #1e6db5;
+  --tju-blue-light: #5B9BD5;
+  --tju-text: #2c2c2c;
+  --tju-text-muted: #CBCED1;
+  --tju-font: '微软雅黑', 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif;
+}
+
+.slidev-layout {
+  font-family: var(--tju-font);
+  color: var(--tju-text);
+}
